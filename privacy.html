@@ -8,11 +8,12 @@
 </head>
 <body>
 <main>
-<header><img src="icon.png" alt=""><div><h1>Polityka prywatności</h1><div class="muted">Aplikacja LessonFlow (Android) · obowiązuje od 14 listopada 2026 r.</div></div></header>
+<header><img src="icon.png" alt=""><div><h1>Polityka prywatności</h1><div class="muted">Aplikacja LessonFlow (Android i komputer) · obowiązuje od 27 grudnia 2026 r.</div></div></header>
 
 <div class="card">
 <strong>W skrócie:</strong> LessonFlow nie ma kont użytkowników, reklam ani własnej analityki. Plan, notatki,
-zastępstwa, zadania i ustawienia są przechowywane wyłącznie na Twoim telefonie. Autor aplikacji nie otrzymuje żadnych Twoich danych.
+zastępstwa, zadania i ustawienia są przechowywane na Twoim telefonie, a jeśli używasz też wersji na komputer – na Twoim komputerze.
+Między tymi urządzeniami przenosisz je tylko Ty. Autor aplikacji nie otrzymuje żadnych Twoich danych, chyba że sam wyślesz mu e-mail.
 </div>
 
 <h2>1. Kto odpowiada za aplikację</h2>
@@ -20,47 +21,74 @@ zastępstwa, zadania i ustawienia są przechowywane wyłącznie na Twoim telefon
 <p>LessonFlow jest niezależną aplikacją. Nie jest powiązana z firmą VULCAN, aSc ani z żadną szkołą – odczytuje publicznie dostępne plany lekcji w formacie VULCAN Plan lekcji Optivum (strony i pliki .xlsx) oraz publiczne plany aSc EduPage.</p>
 
 <h2>2. Jakie dane przetwarza aplikacja i gdzie</h2>
+<p>Ten punkt opisuje aplikację na telefon. Różnice w wersji na komputer są w punkcie 6.</p>
 <ul>
 <li><strong>Adres strony szkoły / planu lekcji</strong> – wpisujesz go sam. Aplikacja pobiera z tego adresu publiczne strony z planem (klasy, nauczyciele, sale, godziny lekcji) bezpośrednio z serwera szkoły. Autor nie pośredniczy w tym połączeniu.</li>
 <li><strong>Kopia planu</strong> – zapisywana na telefonie, by aplikacja i widżet działały bez internetu. Dla funkcji „Wolne sale” i „Wolni nauczyciele” aplikacja pobiera z tej samej strony szkoły publiczne plany sal i nauczycieli i także zapisuje je tylko na telefonie.</li>
 <li><strong>Plan w pliku Excel (.xlsx)</strong> – gdy szkoła publikuje plan jako plik Optivum, aplikacja pobiera go ze strony szkoły albo odczytuje plik, który sam wybierzesz lub udostępnisz. Zawarte w nim skróty i nazwiska nauczycieli, wychowawcy i dyżury są używane tylko na telefonie (plan, Bank danych, dyżury do zatwierdzenia).</li>
-<li><strong>Kalendarz i aktualności szkoły</strong> – jeśli z tego skorzystasz, aplikacja odczytuje publiczny kalendarz roku szkolnego i wpisy z aktualności na stronie szkoły (także w tle, co najwyżej co 12 godzin – można to wyłączyć w Ustawieniach). Znalezione dni wolne, zebrania i terminy są tylko propozycjami do zatwierdzenia, z linkiem do źródła; zapisywane są na telefonie.</li>
-<li><strong>Twoje wpisy</strong> – notatki do lekcji, zastępstwa, dodatkowe i odwołane lekcje, dyżury i wydarzenia, zadania, dni wolne i skrócone lekcje, kolory i nazwy przedmiotów, województwo, ustawienia. Zapisywane tylko na telefonie.</li>
+<li><strong>Kalendarz i aktualności szkoły</strong> – jeśli z tego skorzystasz, aplikacja odczytuje publiczny kalendarz roku szkolnego i wpisy z aktualności na stronie szkoły (także w tle, co najwyżej co 12 godzin – można to wyłączyć w ustawieniach aplikacji). Znalezione dni wolne, zebrania i terminy są tylko propozycjami do zatwierdzenia, z linkiem do źródła; zapisywane są na telefonie.</li>
+<li><strong>Automatyczne zastępstwa</strong> – jeśli szkoła publikuje zastępstwa na publicznej stronie EduPage albo na stronie planu z publicznym API, aplikacja sama je pobiera i wpisuje do „Mojego planu”. Publikowane wpisy mogą zawierać imiona i nazwiska nauczycieli. Aplikacja zapisuje na telefonie tylko zmiany dotyczące Twojego planu. Gdy plan podaje same inicjały, możesz wpisać swoje imię i nazwisko w Banku danych – służy do porównania z listą zastępstw na telefonie i nie jest wysyłane do szkoły ani do autora. Funkcja jest domyślnie włączona; wyłączysz ją przełącznikiem „Zastępstwa ze strony szkoły” w ustawieniach powiadomień.</li>
+<li><strong>Wymiana danych z komputerem</strong> – tylko gdy sam jej użyjesz. Szczegóły w punkcie 5.</li>
+<li><strong>Twoje wpisy</strong> – notatki do lekcji, zastępstwa, dodatkowe i odwołane lekcje, dyżury i wydarzenia, zadania, dni wolne i skrócone lekcje, kolory i nazwy przedmiotów, Bank danych, imię w powitaniu, województwo, ustawienia. Zapisywane na telefonie; trafiają dalej tylko w kopiach opisanych w punkcie 5.</li>
 <li><strong>Zdjęcia i zrzuty ekranu z zastępstwami</strong> – tylko te, które sam wybierzesz, zrobisz aparatem albo udostępnisz do aplikacji. Tekst jest rozpoznawany na telefonie (Google ML Kit, model wbudowany w aplikację); obraz nie jest nigdzie wysyłany. Zdjęcie z aparatu trafia do pamięci podręcznej aplikacji i jest nadpisywane przy kolejnym zdjęciu. Tak samo odczytywany jest zrzut ekranu tygodniowego planu z e-dziennika.</li>
 <li><strong>Plik z e-dziennika (.xlsx)</strong> – tylko plik, który sam wybierzesz albo udostępnisz do aplikacji (np. „Plan nauczyciela” z eduVULCAN). Jest odczytywany na telefonie i porównywany z planem; aplikacja nie łączy się z e-dziennikiem, nie zna Twojego loginu ani hasła i nie wysyła pliku nigdzie dalej.</li>
+<li><strong>Informacja o awarii</strong> – jeśli aplikacja nieoczekiwanie się zamknie, opis błędu (techniczny, bez Twoich wpisów) zapisuje się w pamięci aplikacji na telefonie. Nie trafia do kopii zapasowej Androida i nie jest nigdzie wysyłany automatycznie.</li>
+<li><strong>Kalendarz szkoły w PDF</strong> – tylko plik, który sam udostępnisz do aplikacji. Tekst jest odczytywany na telefonie (na starszych wersjach Androida – rozpoznawany jak ze zdjęcia, w aplikacji, bez wysyłania pliku); znalezione terminy pojawiają się jako propozycje do zatwierdzenia.</li>
 </ul>
+
+<p><strong>Jak często aplikacja łączy się ze stroną szkoły:</strong> plan – przy otwarciu albo powrocie do aplikacji, gdy zapisana kopia ma ponad 30 minut (lista planów – ponad 6 godzin); w tle co 6 godzin tylko Twoje „Moje plany” i strona zastępstw (plan EduPage – najwyżej co 12 godzin); automatyczne zastępstwa – w tle razem ze sprawdzaniem planu i po powrocie do aplikacji, najwyżej co 30 minut (EduPage – co 2 godziny); kalendarz i aktualności – najwyżej co 12 godzin. Wiele planów naraz (np. „Wolne sale”) – tylko na Twoje żądanie, po 2 zapytania z przerwą, zgodnie z robots.txt. Po nieudanym połączeniu kolejna próba dopiero po 5, 15 i 30 minutach. Widżet i przypomnienia korzystają wyłącznie z planu zapisanego w telefonie.</p>
 
 <h2>3. Uprawnienia</h2>
 <ul>
-<li><strong>Internet</strong> – pobieranie planu ze strony szkoły, sprawdzanie, czy plan się zmienił, oraz (jeśli z tego korzystasz) odczyt kalendarza i aktualności szkoły.</li>
+<li><strong>Internet</strong> – pobieranie planu ze strony szkoły, sprawdzanie, czy plan się zmienił, pobieranie zastępstw oraz (jeśli z tego korzystasz) odczyt kalendarza i aktualności szkoły i połączenie z Twoim komputerem w sieci lokalnej.</li>
 <li><strong>Powiadomienia</strong> – przypomnienia o lekcjach, dyżurach, wydarzeniach i zadaniach, powiadomienie „Teraz &amp; Następne”, informacja o zmianach w planie i nowych pozycjach ze strony szkoły.</li>
 <li><strong>Alarmy i przypomnienia</strong> – punktualne przypomnienia i odliczanie do dzwonka.</li>
 <li><strong>Dostęp do trybu Nie przeszkadzać</strong> – tylko jeśli włączysz wyciszanie telefonu na czas lekcji.</li>
 <li><strong>Kalendarz</strong> – tylko gdy sam eksportujesz plan do kalendarza w telefonie. Aplikacja odczytuje listę kalendarzy, dodaje wydarzenia z planem i usuwa wyłącznie wydarzenia, które sama wcześniej dodała. Synchronizację kalendarza (np. z kontem Google) wykonuje system Android według Twoich ustawień konta.</li>
 <li><strong>Uruchamianie po starcie telefonu</strong> – ponowne ustawienie przypomnień po restarcie.</li>
+<li><strong>Kontrola licencji Google Play</strong> – dodawana przez Google Play (ochrona przed kopiami aplikacji spoza Sklepu); nie daje aplikacji dostępu do żadnych Twoich danych.</li>
 </ul>
-<p>Aplikacja nie prosi o dostęp do lokalizacji, kontaktów, mikrofonu ani całej galerii (zdjęcie wybierasz w systemowym oknie wyboru).</p>
+<p>Aplikacja nie prosi o dostęp do lokalizacji, kontaktów, mikrofonu ani całej galerii (zdjęcie wybierasz w systemowym oknie wyboru), ani o uprawnienie do aparatu (zdjęcie robi aplikacja aparatu, a kod QR odczytuje skaner Google).</p>
 
 <h2>4. Dane przekazywane innym podmiotom</h2>
 <p>Autor nie zbiera, nie sprzedaje i nie udostępnia Twoich danych. Wyjątki techniczne, na które autor nie ma wpływu:</p>
 <ul>
 <li><strong>Serwer szkoły</strong> – jak przy każdym otwarciu strony internetowej, serwer szkoły otrzymuje adres IP telefonu i informacje techniczne o zapytaniu. Aplikacja przedstawia się nazwą „LessonFlow” i adresem tej strony, pobiera plan w sposób oszczędny (pamięć podręczna, kilka zapytań naraz z przerwami) i szanuje plik robots.txt szkoły przy pobieraniu wielu planów naraz.</li>
+<li><strong>EduPage i Kalendarz Google szkoły</strong> – jeśli plan lub zastępstwa Twojej szkoły są w EduPage albo szkoła publikuje swój kalendarz jako publiczny Kalendarz Google, aplikacja pobiera je z serwerów tych usług. Otrzymują one wtedy te same informacje techniczne co serwer szkoły.</li>
+<li><strong>Skaner kodów Google</strong> – przy łączeniu z komputerem kod QR odczytuje skaner z Usług Google Play. Według Google obraz jest przetwarzany na urządzeniu, a wyniki i zdjęcia nie są przechowywane przez Google.</li>
 <li><strong>Google ML Kit</strong> – biblioteka rozpoznawania tekstu może wysyłać do Google dane diagnostyczne: model i system urządzenia, nazwę i wersję aplikacji, identyfikator instalacji (niepozwalający zidentyfikować osoby), czasy działania i kody błędów. Treść zdjęć i rozpoznany tekst nie są wysyłane. Szczegóły: <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit – ujawnianie danych</a>.</li>
-<li><strong>Google Play</strong> – instalacja i aktualizacje odbywają się przez Google Play na zasadach Google.</li>
+<li><strong>Google Play</strong> – instalacja i aktualizacje odbywają się przez Google Play na zasadach Google. Okienko oceny aplikacji (pokazywane najwyżej raz) jest okienkiem Google Play – ocenę i opinię wysyłasz do Google, aplikacja jej nie widzi.</li>
+<li><strong>„Zgłoś błąd”</strong> – tylko gdy sam wybierzesz tę opcję, aplikacja przygotowuje w Twoim programie pocztowym e-mail do autora z wersją aplikacji, modelem telefonu i wersją Androida, opisem ostatniej awarii oraz ostrzeżeniami i błędami z dziennika aplikacji (bez planu, notatek i innych wpisów; adresy e-mail są usuwane). Przed wysłaniem widzisz całą treść i możesz ją zmienić. Autor używa jej wyłącznie do naprawy błędu.</li>
 </ul>
 
-<h2>5. Kopia zapasowa</h2>
-<p><strong>Kopia z aplikacji</strong> (Ustawienia → Eksport i kopia zapasowa) to plik zapisany tam, gdzie sam wskażesz (np. w pamięci telefonu albo na swoim dysku w chmurze). Zawiera notatki, zmiany w planie, dyżury, wydarzenia, zadania i ustawienia. Autor nie ma do niego dostępu; wczytujesz go tylko Ty, wybierając plik w systemowym oknie.</p>
-<p>Jeśli masz włączoną kopię zapasową Androida, system może zapisać na Twoim koncie Google ustawienia aplikacji oraz Twoje wpisy (notatki, zmiany w planie, dyżury) – zgodnie z ustawieniami telefonu. Pobrane plany szkoły nie trafiają do tej kopii; po przywróceniu aplikacja pobierze je ponownie.</p>
+<h2>5. Kopia zapasowa i wymiana danych z komputerem</h2>
+<p><strong>Kopia z aplikacji</strong> (Narzędzia → Kopia zapasowa) to plik zapisany tam, gdzie sam wskażesz (np. w pamięci telefonu albo na swoim dysku w chmurze). Zawiera notatki, zmiany w planie, dyżury, wydarzenia, zadania i ustawienia (w tym adres planu, Bank danych i plany wpisane ręcznie). Autor nie ma do niego dostępu; wczytujesz go tylko Ty, wybierając plik w systemowym oknie.</p>
+<p><strong>Automatyczna kopia</strong> (gdy ją włączysz) zapisuje ten sam plik co kopia z aplikacji, sama co dzień albo co tydzień, do folderu, który wskażesz (np. na telefonie albo na swoim Dysku Google przez systemowy wybór folderu). Aplikacja nie wysyła jej nigdzie indziej.</p>
+<p><strong>Połączenie z komputerem kodem QR</strong> (Narzędzia → Kopia zapasowa → „Wyślij na komputer” albo „Pobierz z komputera”) przesyła taką samą kopię bezpośrednio między Twoim telefonem a Twoim komputerem w tej samej sieci lokalnej, bez serwera autora i bez chmury. Komputer przyjmuje połączenie tylko wtedy, gdy okno z kodem jest otwarte, i tylko od telefonu, który zeskanował ten kod. Od wersji 1.4.1 kopia jest szyfrowana (AES-256-GCM) kluczem, który powstaje z hasła zapisanego w kodzie. Hasło nie jest wysyłane przez sieć, dlatego nie pokazuj kodu innym osobom. Po zamknięciu okna kod przestaje działać.</p>
+<p><strong>Wymiana przez folder w chmurze</strong> (gdy ją włączysz) – telefon i komputer zapisują kopie w folderze, który sam wskażesz, np. w OneDrive albo na Dysku Google. Pliki przesyła i przechowuje dostawca tego dysku na Twoim koncie i na swoich zasadach. LessonFlow nie loguje się do niego i nie zna Twojego hasła.</p>
+<p>Jeśli masz włączoną kopię zapasową Androida, system może zapisać na Twoim koncie Google ustawienia aplikacji oraz Twoje wpisy (notatki, zmiany w planie, dyżury) – zgodnie z ustawieniami telefonu. Pobrane plany szkoły nie trafiają do tej kopii; po przywróceniu aplikacja pobierze je ponownie. Wyjątkiem są poprzednie wersje Twojego planu (sprzed zmiany planu w trakcie roku) – zapisywane, żeby po zmianie telefonu licznik godzin nadal był poprawny.</p>
 
-<h2>6. Jak usunąć dane</h2>
-<p>Wszystkie dane aplikacji usuniesz, odinstalowując ją albo wybierając w ustawieniach Androida: Aplikacje → LessonFlow → Pamięć → Wyczyść dane. Wydarzenia wyeksportowane do kalendarza usuniesz w aplikacji (Ustawienia → Eksport i kopia zapasowa → Usuń z kalendarza) albo w samym kalendarzu. Pliki kopii zapasowej usuwasz sam, tam gdzie je zapisałeś.</p>
+<h2>6. Wersja na komputer</h2>
+<ul>
+<li><strong>Gdzie są dane</strong> – plany, wpisy i kopia odebrana z telefonu są zapisywane w folderze aplikacji na Twoim komputerze (w Windows: <code>%APPDATA%\LessonFlow</code>), a część ustawień w ustawieniach Twojego konta użytkownika. Autor nie ma do nich dostępu.</li>
+<li><strong>Internet</strong> – aplikacja pobiera publiczny plan, a gdy z tego korzystasz, także kalendarz ze strony szkoły, na tych samych zasadach co telefon. Zastępstw sama nie pobiera.</li>
+<li><strong>Zdjęcia i pliki</strong> – tylko te, które sam wskażesz, wkleisz albo przeciągniesz. Tekst rozpoznaje na komputerze funkcja wbudowana w Windows (w innych systemach program Tesseract); LessonFlow nie wysyła obrazu. Wersja na komputer nie używa Google ML Kit.</li>
+<li><strong>Zasobnik i autostart</strong> – przypomnienia działają lokalnie; uruchamianie razem z systemem włączasz sam.</li>
+</ul>
 
-<h2>7. Dzieci</h2>
+<h2>7. Jak usunąć dane</h2>
+<p>Wszystkie dane aplikacji usuniesz, odinstalowując ją albo wybierając w ustawieniach Androida: Aplikacje → LessonFlow → Pamięć → Wyczyść dane. Wydarzenia wyeksportowane do kalendarza usuniesz w aplikacji (Narzędzia → Do kalendarza Google → Usuń z kalendarza) albo w samym kalendarzu. Pliki kopii zapasowej (także w folderze w chmurze) usuwasz sam, tam gdzie je zapisałeś. Na komputerze usuń folder danych aplikacji – samo odinstalowanie programu z instalatora może go zostawić.</p>
+
+<h2>8. Dzieci</h2>
 <p>Aplikacja jest przeznaczona dla nauczycieli i uczniów szkół ponadpodstawowych. Nie zbiera danych osobowych dzieci ani nikogo innego.</p>
 
-<h2>8. Zmiany polityki</h2>
+<h2>9. Zmiany polityki</h2>
 <p>O zmianach poinformujemy na tej stronie, aktualizując datę obowiązywania na górze.</p>
+<p class="muted">27 grudnia 2026 r. – dopisane: automatyczne zastępstwa (EduPage i strony planu z API), wymiana danych z komputerem (szyfrowane połączenie kodem QR i folder w chmurze), wersja na komputer, skaner kodów Google, publiczne kalendarze Google szkół.</p>
+<p class="muted">20 listopada 2026 r. – dopisane: jak często aplikacja łączy się ze stroną szkoły.</p>
+<p class="muted">18 listopada 2026 r. – dopisane: „Zgłoś błąd” (e-mail wysyłany przez użytkownika), zapis informacji o awarii na telefonie, okienko oceny Google Play, kontrola licencji Google Play; nowe nazwy miejsc w aplikacji (Narzędzia, Więcej).</p>
+<p class="muted">17 listopada 2026 r. – dopisane: automatyczna kopia do wybranego folderu.</p>
+<p class="muted">16 listopada 2026 r. – dopisane: kalendarz szkoły z pliku PDF (odczyt na telefonie); doprecyzowane: kopia zapasowa Androida obejmuje poprzednie wersje Twojego planu (licznik godzin).</p>
 <p class="muted">14 listopada 2026 r. – dopisane: plany w plikach .xlsx (ze strony szkoły i z telefonu), kalendarz i aktualności szkoły (także sprawdzanie w tle), zadania.</p>
 <p class="muted">5 listopada 2026 r. – doprecyzowane: zakres kopii zapasowej Androida (bez pobranych planów szkoły), sposób łączenia się z serwerem szkoły.</p>
 <p class="muted">2 listopada 2026 r. – dopisane: plany aSc EduPage, plany sal i nauczycieli, import tygodnia z e-dziennika (plik .xlsx i zrzut ekranu), kopia zapasowa z aplikacji.</p>
